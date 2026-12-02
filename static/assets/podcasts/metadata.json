@@ -14,6 +14,16 @@
   },
   "episodes": [
     {
+      "file": "2026_Week12.mp3",
+      "title": "Slop Take: Week 12 Recap and Week 13 Preview",
+      "description": "In this episode of Slop Take, we dive into the latest developments in 'The League' as we approach the critical Week 13 matchups. We analyze standout performances, dissect underwhelming outings, and provide strategic insights to help you navigate the playoff push. Plus, we draw parallels to the NFL's current landscape, including injury updates and depth chart changes, to inform your fantasy decisions.",
+      "pubDate": "2026-12-02",
+      "duration": "00:19:54",
+      "chapters": "2026_Week12.chapters.json",
+      "explicit": false,
+      "episodeType": "regular"
+    },
+    {
       "file": "2026_Week11.mp3",
       "title": "Slop Take: Week 11 Breakdown and Week 12 Preview",
       "description": "In this week's episode of Slop Take, we dive into the intense Week 11 action of 'The League.' We analyze standout performances, dissect the biggest blunders, and provide a comprehensive power ranking as we approach the playoffs. Plus, we preview the crucial Week 12 matchups and offer strategic advice to keep your fantasy team ahead of the competition.",

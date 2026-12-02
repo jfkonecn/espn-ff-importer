@@ -6,7 +6,7 @@
     <description>The League&#39;s Official AI Slop Podcast</description>
     <language>en-us</language>
     <copyright>Slop Take</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 20:04:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:41:17 +0000</lastBuildDate>
     <atom:link href="https://jfkonecn.github.io/espn-ff-importer/podcasts.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Eric&#39;s Beard</itunes:author>
     <itunes:summary>The League&#39;s Official AI Slop Podcast</itunes:summary>
@@ -119,6 +119,19 @@
       <itunes:duration>00:20:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    
+    <item>
+      <title>Slop Take: Week 12 Recap and Week 13 Preview</title>
+      <description>In this episode of Slop Take, we dive into the latest developments in &#39;The League&#39; as we approach the critical Week 13 matchups. We analyze standout performances, dissect underwhelming outings, and provide strategic insights to help you navigate the playoff push. Plus, we draw parallels to the NFL&#39;s current landscape, including injury updates and depth chart changes, to inform your fantasy decisions.</description>
+      <itunes:summary>In this episode of Slop Take, we dive into the latest developments in &#39;The League&#39; as we approach the critical Week 13 matchups. We analyze standout performances, dissect underwhelming outings, and provide strategic insights to help you navigate the playoff push. Plus, we draw parallels to the NFL&#39;s current landscape, including injury updates and depth chart changes, to inform your fantasy decisions.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week12.mp3</guid>
+      <enclosure url="https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week12.mp3" length="19099941" type="audio/mpeg" />
+      <podcast:chapters url="https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week12.chapters.json" type="application/json" />
+      <itunes:duration>00:19:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>regular</itunes:episodeType>
     </item>
     
     <item>
