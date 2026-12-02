@@ -178,3 +178,19 @@
 
 ---
 
+## Week 12
+
+**America's Team** 147.40 - **Caleb's Cats** 195.92 *(Winner: Caleb's Cats)*
+
+**Majestic mountain men** 93.80 - **Advanced Metrics** 87.34 *(Winner: Majestic mountain men)*
+
+**Jensen Huang and Sons** 123.02 - **Love Handles** 100.44 *(Winner: Jensen Huang and Sons)*
+
+**Boeing's Hitmen ** 125.26 - **Latin Fury** 95.00 *(Winner: Boeing's Hitmen )*
+
+**#1 GangGreen** 120.32 - **The Injured Preserve** 134.24 *(Winner: The Injured Preserve)*
+
+**Embrace the Darkness** 130.34 - **It's MillerTime** 115.52 *(Winner: Embrace the Darkness)*
+
+---
+
