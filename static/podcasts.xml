@@ -6,7 +6,7 @@
     <description>The League&#39;s Official AI Slop Podcast</description>
     <language>en-us</language>
     <copyright>Slop Take</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 06:41:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:52:48 +0000</lastBuildDate>
     <atom:link href="https://jfkonecn.github.io/espn-ff-importer/podcasts.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Eric&#39;s Beard</itunes:author>
     <itunes:summary>The League&#39;s Official AI Slop Podcast</itunes:summary>
@@ -118,6 +118,19 @@
       <podcast:chapters url="https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week2.chapters.json" type="application/json" />
       <itunes:duration>00:20:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    
+    <item>
+      <title>Slop Take: Week 13 Breakdown and Playoff Push</title>
+      <description>In this week&#39;s episode of Slop Take, we dive into the high-stakes action of Week 13 in &#39;The League.&#39; From analyzing the top and bottom performances to ranking team strengths and previewing crucial matchups, we&#39;ve got you covered. Plus, we connect the dots between fantasy football and broader sports narratives, ensuring you&#39;re entertained and informed.</description>
+      <itunes:summary>In this week&#39;s episode of Slop Take, we dive into the high-stakes action of Week 13 in &#39;The League.&#39; From analyzing the top and bottom performances to ranking team strengths and previewing crucial matchups, we&#39;ve got you covered. Plus, we connect the dots between fantasy football and broader sports narratives, ensuring you&#39;re entertained and informed.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 20:44:56 +0000</pubDate>
+      <guid isPermaLink="false">https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week13.mp3</guid>
+      <enclosure url="https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week13.mp3" length="18318776" type="audio/mpeg" />
+      <podcast:chapters url="https://jfkonecn.github.io/espn-ff-importer/assets/podcasts/2026_Week13.chapters.json" type="application/json" />
+      <itunes:duration>00:19:05</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     
