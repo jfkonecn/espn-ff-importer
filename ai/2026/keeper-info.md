@@ -158,7 +158,7 @@
 | Ja'Marr Chase | WR | CIN | 62 | 67 | 0 | Yes |
 | Justin Jefferson | WR | MIN | 59 | 64 | 0 | Yes |
 | Bhayshul Tuten | RB | JAX | 28 | 33 | 0 | Yes |
-| J.K. Dobbins | RB | DEN | 5 | 10 | 0 | Yes |
+| J.K. Dobbins | RB | JAX | 5 | 10 | 0 | Yes |
 | Harold Fannin Jr. | TE | CLE | 7 | 12 | 0 | Yes |
 | Jonathon Brooks | FLEX | CAR | 4 | 9 | 0 | Yes |
 | Josh Downs | Bench | KC | 2 | 7 | 0 | Yes |

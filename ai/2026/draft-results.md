@@ -89,7 +89,7 @@
 | 82 | Embrace the Darkness | Jordan Cunningham | David Montgomery | RB | HOU | $22 | No |
 | 83 | It's MillerTime | Colin Miller | Tucker Kraft | TE | GB | $8 | No |
 | 84 | Boeing's Hitmen  | Bradford Evans | Carnell Tate | WR | TEN | $9 | No |
-| 85 | Jensen Huang and Sons | Tarek Kaakani | J.K. Dobbins | RB | DEN | $5 | No |
+| 85 | Jensen Huang and Sons | Tarek Kaakani | J.K. Dobbins | RB | JAX | $5 | No |
 | 86 | America's Team | Eric Stevens | Jadarian Price | RB | SEA | $22 | No |
 | 87 | Love Handles | Justin Willer | DJ Moore | Bench | BUF | $12 | No |
 | 88 | Advanced Metrics | John Konecny | Tony Pollard | FLEX | TEN | $22 | No |

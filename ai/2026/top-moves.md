@@ -4,48 +4,48 @@
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Joe Milton III | RB | PHI | 0.3% | 5.1% |
-| 2 | Drew Stevens | TE | ARI | 0.2% | 8.2% |
-| 3 | Malachi Fields | WR | NYG | 0.2% | 7.9% |
-| 4 | Eagles D/ST | D/ST | PHI | 0.1% | 26.6% |
-| 5 | Sam Darnold | RB | LAC | 0.1% | 19.1% |
-| 6 | Sam Roush | WR | CAR | 0.1% | 0.2% |
-| 7 | Shedeur Sanders | RB | CIN | 0.1% | 1.2% |
-| 8 | Cam Ward | RB | TEN | 0.0% | 26.2% |
-| 9 | AJ Barner | WR | LAC | 0.0% | 10.7% |
-| 10 | Justin Tucker | TE | KC | 0.0% | 0.4% |
-| 11 | Greg Dulcich | WR | MIA | 0.0% | 2.2% |
-| 12 | Cooper Kupp | WR | LAC | 0.0% | 7.1% |
-| 13 | Xavier Gipson | WR | NYG | 0.0% | 0.1% |
-| 14 | Brandon McManus | TE | LAR | 0.0% | 0.5% |
-| 15 | Cardinals D/ST | D/ST | PIT | 0.0% | 0.5% |
-| 16 | Spencer Rattler | RB | NO | 0.0% | 0.1% |
-| 17 | KaVontae Turpin | WR | DAL | 0.0% | 1.1% |
-| 18 | Joey Slye | TE | TEN | 0.0% | 1.1% |
-| 19 | Jaheim Bell | WR | FA | 0.0% | 0.0% |
-| 20 | Marcedes Lewis | WR | FA | 0.0% | 0.0% |
+| 1 | Kaelon Black | RB | TB | 0.6% | 33.4% |
+| 2 | Cam Ward | RB | TEN | 0.6% | 41.1% |
+| 3 | Caleb Douglas | WR | MIA | 0.5% | 37.0% |
+| 4 | Samaje Perine | RB | CHI | 0.5% | 33.0% |
+| 5 | Justice Hill | RB | BAL | 0.5% | 32.7% |
+| 6 | Bears D/ST | D/ST | CAR | 0.5% | 46.2% |
+| 7 | Emanuel Wilson | RB | LAC | 0.4% | 26.5% |
+| 8 | Fernando Mendoza | RB | LV | 0.4% | 28.7% |
+| 9 | Jordan Mason | RB | MIN | 0.4% | 64.8% |
+| 10 | Dylan Sampson | RB | CIN | 0.4% | 32.9% |
+| 11 | Keenan Allen | WR | TB | 0.4% | 46.0% |
+| 12 | Konata Mumpfield | WR | LAR | 0.3% | 21.5% |
+| 13 | Mike Washington Jr. | RB | LV | 0.3% | 13.4% |
+| 14 | RJ Harvey | RB | DEN | 0.3% | 53.2% |
+| 15 | Baker Mayfield | RB | SF | 0.3% | 30.4% |
+| 16 | Tyler Allgeier | RB | PIT | 0.3% | 68.6% |
+| 17 | Adonai Mitchell | WR | NYJ | 0.3% | 39.4% |
+| 18 | Austin Ekeler | RB | ARI | 0.3% | 18.6% |
+| 19 | Pat Bryant | WR | DEN | 0.3% | 6.6% |
+| 20 | J.J. McCarthy | RB | NYG | 0.3% | 31.8% |
 
 ## Most Dropped Players
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Deshaun Watson | RB | CIN | -9.6% | 42.2% |
-| 2 | Antonio Williams | WR | ARI | -4.4% | 54.0% |
-| 3 | Malik Washington | WR | MIA | -3.0% | 26.8% |
-| 4 | Tyler Shough | RB | NO | -2.3% | 57.6% |
-| 5 | Puka Nacua | WR | LAR | -2.2% | 75.4% |
-| 6 | Giants D/ST | D/ST | NYG | -2.1% | 40.0% |
-| 7 | Brian Thomas Jr. | WR | HOU | -1.2% | 41.6% |
-| 8 | Commanders D/ST | D/ST | ARI | -1.2% | 60.4% |
-| 9 | Ryan Flournoy | WR | DAL | -1.1% | 38.2% |
-| 10 | Colston Loveland | WR | CAR | -1.0% | 95.7% |
-| 11 | Jets D/ST | D/ST | NYJ | -1.0% | 31.6% |
-| 12 | A.J. Brown | WR | NE | -0.9% | 75.5% |
-| 13 | Jack Bech | WR | LV | -0.9% | 7.7% |
-| 14 | Michael Pittman Jr. | WR | SEA | -0.9% | 35.6% |
-| 15 | Xavier Hutchinson | WR | HOU | -0.8% | 35.0% |
-| 16 | Jason Sanders | TE | NYJ | -0.8% | 31.5% |
-| 17 | Harrison Butker | TE | KC | -0.8% | 49.5% |
-| 18 | Jaguars D/ST | D/ST | HOU | -0.7% | 84.0% |
-| 19 | Aaron Rodgers | RB | FA | -0.7% | 17.7% |
-| 20 | Fernando Mendoza | RB | LV | -0.7% | 34.9% |
+| 1 | Chris Rodriguez Jr. | RB | HOU | -1.0% | 66.9% |
+| 2 | Jadarian Price | RB | LAC | -0.8% | 52.9% |
+| 3 | Sam Darnold | RB | LAC | -0.6% | 56.7% |
+| 4 | Josh Cameron | WR | HOU | -0.5% | 45.8% |
+| 5 | Drew Stevens | TE | ARI | -0.5% | 55.3% |
+| 6 | Puka Nacua | WR | LAR | -0.5% | 69.3% |
+| 7 | Devin Singletary | RB | NYG | -0.5% | 40.7% |
+| 8 | Jayden Daniels | RB | ARI | -0.4% | 96.5% |
+| 9 | Emmett Johnson | RB | KC | -0.3% | 88.2% |
+| 10 | Harrison Butker | TE | KC | -0.3% | 38.7% |
+| 11 | Jaxon Smith-Njigba | WR | LAC | -0.3% | 99.6% |
+| 12 | Bills D/ST | D/ST | BUF | -0.3% | 75.3% |
+| 13 | Chris Olave | WR | NO | -0.3% | 99.0% |
+| 14 | Chig Okonkwo | WR | ARI | -0.3% | 70.1% |
+| 15 | Kyren Williams | RB | LAR | -0.3% | 98.3% |
+| 16 | Brandon Aubrey | TE | DAL | -0.3% | 97.6% |
+| 17 | Sam Roush | WR | CAR | -0.3% | 11.2% |
+| 18 | Joe Burrow | RB | CHI | -0.2% | 99.4% |
+| 19 | Nico Collins | WR | HOU | -0.2% | 98.9% |
+| 20 | George Pickens | WR | DAL | -0.2% | 99.0% |

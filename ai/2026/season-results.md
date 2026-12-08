@@ -194,3 +194,19 @@
 
 ---
 
+## Week 13
+
+**Caleb's Cats** 86.60 - **Advanced Metrics** 136.88 *(Winner: Advanced Metrics)*
+
+**Love Handles** 131.52 - **America's Team** 93.86 *(Winner: Love Handles)*
+
+**Latin Fury** 77.70 - **Majestic mountain men** 91.78 *(Winner: Majestic mountain men)*
+
+**The Injured Preserve** 97.52 - **Jensen Huang and Sons** 131.76 *(Winner: Jensen Huang and Sons)*
+
+**It's MillerTime** 114.42 - **Boeing's Hitmen ** 106.70 *(Winner: It's MillerTime)*
+
+**Embrace the Darkness** 81.32 - **#1 GangGreen** 115.16 *(Winner: #1 GangGreen)*
+
+---
+
