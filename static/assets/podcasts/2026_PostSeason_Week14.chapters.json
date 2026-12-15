@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 108,
+      "title": "Commercial 1 - Fantasy Feast"
+    },
+    {
+      "startTime": 145,
+      "title": "Best Team"
+    },
+    {
+      "startTime": 306,
+      "title": "Worst Team"
+    },
+    {
+      "startTime": 409,
+      "title": "Power Ranking"
+    },
+    {
+      "startTime": 617,
+      "title": "Matchup Preview"
+    },
+    {
+      "startTime": 798,
+      "title": "Commercial 2 - Commish Command Center"
+    },
+    {
+      "startTime": 838,
+      "title": "Final Take"
+    }
+  ]
+}
