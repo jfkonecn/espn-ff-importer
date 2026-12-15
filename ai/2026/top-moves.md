@@ -4,48 +4,48 @@
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Kaelon Black | RB | TB | 0.6% | 33.4% |
-| 2 | Cam Ward | RB | TEN | 0.6% | 41.1% |
-| 3 | Caleb Douglas | WR | MIA | 0.5% | 37.0% |
-| 4 | Samaje Perine | RB | CHI | 0.5% | 33.0% |
-| 5 | Justice Hill | RB | BAL | 0.5% | 32.7% |
-| 6 | Bears D/ST | D/ST | CAR | 0.5% | 46.2% |
-| 7 | Emanuel Wilson | RB | LAC | 0.4% | 26.5% |
-| 8 | Fernando Mendoza | RB | LV | 0.4% | 28.7% |
-| 9 | Jordan Mason | RB | MIN | 0.4% | 64.8% |
-| 10 | Dylan Sampson | RB | CIN | 0.4% | 32.9% |
-| 11 | Keenan Allen | WR | TB | 0.4% | 46.0% |
-| 12 | Konata Mumpfield | WR | LAR | 0.3% | 21.5% |
-| 13 | Mike Washington Jr. | RB | LV | 0.3% | 13.4% |
-| 14 | RJ Harvey | RB | DEN | 0.3% | 53.2% |
-| 15 | Baker Mayfield | RB | SF | 0.3% | 30.4% |
-| 16 | Tyler Allgeier | RB | PIT | 0.3% | 68.6% |
-| 17 | Adonai Mitchell | WR | NYJ | 0.3% | 39.4% |
-| 18 | Austin Ekeler | RB | ARI | 0.3% | 18.6% |
-| 19 | Pat Bryant | WR | DEN | 0.3% | 6.6% |
-| 20 | J.J. McCarthy | RB | NYG | 0.3% | 31.8% |
+| 1 | Sione Vaki | RB | DET | 1.1% | 56.0% |
+| 2 | J.K. Dobbins | RB | HOU | 0.1% | 40.6% |
+| 3 | Isiah Pacheco | RB | DET | 0.1% | 26.2% |
+| 4 | Raheim Sanders | RB | CIN | 0.1% | 4.5% |
+| 5 | Dylan Sampson | RB | CIN | 0.1% | 52.6% |
+| 6 | De'Von Achane | RB | MIA | 0.1% | 25.1% |
+| 7 | Harrison Mevis | TE | FA | 0.1% | 14.9% |
+| 8 | Jalen Hurts | RB | PHI | 0.1% | 23.7% |
+| 9 | Mason Rudolph | RB | SEA | 0.1% | 3.6% |
+| 10 | Terry McLaurin | WR | ARI | 0.0% | 26.8% |
+| 11 | Josh Cameron | WR | HOU | 0.0% | 28.9% |
+| 12 | Jaxson Dart | RB | NYG | 0.0% | 18.9% |
+| 13 | LeQuint Allen Jr. | RB | HOU | 0.0% | 0.3% |
+| 14 | Kyle Monangai | RB | CAR | 0.0% | 82.3% |
+| 15 | Jaylen Wright | RB | MIA | 0.0% | 28.1% |
+| 16 | Harrison Wallace III | WR | PIT | 0.0% | 6.2% |
+| 17 | Drake Maye | RB | NE | 0.0% | 62.0% |
+| 18 | Salvon Ahmed | RB | CAR | 0.0% | 0.6% |
+| 19 | Max Hurleman | WR | SEA | 0.0% | 0.5% |
+| 20 | Lew Nichols | RB | SEA | 0.0% | 0.0% |
 
 ## Most Dropped Players
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Chris Rodriguez Jr. | RB | HOU | -1.0% | 66.9% |
-| 2 | Jadarian Price | RB | LAC | -0.8% | 52.9% |
-| 3 | Sam Darnold | RB | LAC | -0.6% | 56.7% |
-| 4 | Josh Cameron | WR | HOU | -0.5% | 45.8% |
-| 5 | Drew Stevens | TE | ARI | -0.5% | 55.3% |
-| 6 | Puka Nacua | WR | LAR | -0.5% | 69.3% |
-| 7 | Devin Singletary | RB | NYG | -0.5% | 40.7% |
-| 8 | Jayden Daniels | RB | ARI | -0.4% | 96.5% |
-| 9 | Emmett Johnson | RB | KC | -0.3% | 88.2% |
-| 10 | Harrison Butker | TE | KC | -0.3% | 38.7% |
-| 11 | Jaxon Smith-Njigba | WR | LAC | -0.3% | 99.6% |
-| 12 | Bills D/ST | D/ST | BUF | -0.3% | 75.3% |
-| 13 | Chris Olave | WR | NO | -0.3% | 99.0% |
-| 14 | Chig Okonkwo | WR | ARI | -0.3% | 70.1% |
-| 15 | Kyren Williams | RB | LAR | -0.3% | 98.3% |
-| 16 | Brandon Aubrey | TE | DAL | -0.3% | 97.6% |
-| 17 | Sam Roush | WR | CAR | -0.3% | 11.2% |
-| 18 | Joe Burrow | RB | CHI | -0.2% | 99.4% |
-| 19 | Nico Collins | WR | HOU | -0.2% | 98.9% |
-| 20 | George Pickens | WR | DAL | -0.2% | 99.0% |
+| 1 | Chris Rodriguez Jr. | RB | HOU | -0.8% | 42.8% |
+| 2 | Bears D/ST | D/ST | CAR | -0.5% | 82.9% |
+| 3 | DeVonta Smith | WR | PHI | -0.4% | 97.7% |
+| 4 | Tyler Bass | TE | BUF | -0.3% | 90.4% |
+| 5 | Tucker Kraft | WR | GB | -0.3% | 85.2% |
+| 6 | Jonah Coleman | RB | DEN | -0.3% | 93.8% |
+| 7 | Blake Corum | RB | LAR | -0.3% | 91.3% |
+| 8 | T.J. Hockenson | WR | MIN | -0.3% | 92.2% |
+| 9 | Jahmyr Gibbs | RB | DET | -0.3% | 99.6% |
+| 10 | C.J. Stroud | RB | HOU | -0.3% | 90.1% |
+| 11 | Zach Charbonnet | RB | LAC | -0.3% | 91.2% |
+| 12 | Rhamondre Stevenson | RB | NE | -0.3% | 91.8% |
+| 13 | Mike Evans | WR | TB | -0.3% | 93.2% |
+| 14 | Parker Washington | WR | HOU | -0.3% | 95.3% |
+| 15 | Bucky Irving | RB | SF | -0.3% | 99.0% |
+| 16 | Caleb Williams | RB | CAR | -0.3% | 92.5% |
+| 17 | Emmett Johnson | RB | KC | -0.3% | 78.3% |
+| 18 | Sam LaPorta | WR | DET | -0.3% | 96.2% |
+| 19 | Cam Little | TE | HOU | -0.3% | 94.6% |
+| 20 | Carnell Tate | WR | TEN | -0.3% | 92.2% |

@@ -210,3 +210,19 @@
 
 ---
 
+## Week 14
+
+**Love Handles** 100.44 - **Caleb's Cats** 120.84 *(Winner: Caleb's Cats)*
+
+**Advanced Metrics** 164.24 - **Latin Fury** 120.86 *(Winner: Advanced Metrics)*
+
+**America's Team** 148.18 - **The Injured Preserve** 132.18 *(Winner: America's Team)*
+
+**Majestic mountain men** 103.14 - **It's MillerTime** 138.36 *(Winner: It's MillerTime)*
+
+**Jensen Huang and Sons** 105.96 - **Embrace the Darkness** 104.18 *(Winner: Jensen Huang and Sons)*
+
+**Boeing's Hitmen ** 107.82 - **#1 GangGreen** 127.48 *(Winner: #1 GangGreen)*
+
+---
+

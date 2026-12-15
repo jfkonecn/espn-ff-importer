@@ -2,19 +2,19 @@
 
 **League:** The League
 **Season:** 2026
-**Current Week:** 14
+**Current Week:** 15
 
 | Rank | Team Name | Owner | Points | Record (W-L-T) | Points For | Points Against |
 |------|-----------|-------|--------|----------------|------------|----------------|
-| 1 | The Injured Preserve | Conner Graeff | 1693.06 | 10-3-0 | 1693.06 | 1396.84 |
-| 2 | Caleb's Cats | michael machas | 1647.80 | 7-6-0 | 1647.80 | 1589.14 |
-| 3 | #1 GangGreen | Paul Konecny | 1635.54 | 7-6-0 | 1635.54 | 1517.84 |
-| 4 | Embrace the Darkness | Jordan Cunningham | 1602.58 | 5-8-0 | 1602.58 | 1577.50 |
-| 5 | America's Team | Eric Stevens | 1560.38 | 7-6-0 | 1560.38 | 1640.94 |
-| 6 | Boeing's Hitmen  | Bradford Evans | 1508.40 | 6-7-0 | 1508.40 | 1540.50 |
-| 7 | Latin Fury | Benito Molina | 1504.68 | 5-8-0 | 1504.68 | 1556.82 |
-| 8 | It's MillerTime | Colin Miller | 1401.06 | 6-7-0 | 1401.06 | 1470.46 |
-| 9 | Advanced Metrics | John Konecny | 1381.90 | 6-7-0 | 1381.90 | 1389.74 |
-| 10 | Jensen Huang and Sons | Tarek Kaakani | 1377.90 | 6-7-0 | 1377.90 | 1509.38 |
-| 11 | Majestic mountain men | Matthew Stevens | 1373.96 | 7-6-0 | 1373.96 | 1430.08 |
-| 12 | Love Handles | Justin Willer | 1341.64 | 6-7-0 | 1341.64 | 1409.66 |
+| 1 | The Injured Preserve | Conner Graeff | 1825.24 | 10-4-0 | 1825.24 | 1545.02 |
+| 2 | Caleb's Cats | michael machas | 1768.64 | 8-6-0 | 1768.64 | 1689.58 |
+| 3 | #1 GangGreen | Paul Konecny | 1763.02 | 8-6-0 | 1763.02 | 1625.66 |
+| 4 | America's Team | Eric Stevens | 1708.56 | 8-6-0 | 1708.56 | 1773.12 |
+| 5 | Embrace the Darkness | Jordan Cunningham | 1706.76 | 5-9-0 | 1706.76 | 1683.46 |
+| 6 | Latin Fury | Benito Molina | 1625.54 | 5-9-0 | 1625.54 | 1721.06 |
+| 7 | Boeing's Hitmen  | Bradford Evans | 1616.22 | 6-8-0 | 1616.22 | 1667.98 |
+| 8 | Advanced Metrics | John Konecny | 1546.14 | 7-7-0 | 1546.14 | 1510.60 |
+| 9 | It's MillerTime | Colin Miller | 1539.42 | 7-7-0 | 1539.42 | 1573.60 |
+| 10 | Jensen Huang and Sons | Tarek Kaakani | 1483.86 | 7-7-0 | 1483.86 | 1613.56 |
+| 11 | Majestic mountain men | Matthew Stevens | 1477.10 | 7-7-0 | 1477.10 | 1568.44 |
+| 12 | Love Handles | Justin Willer | 1442.08 | 6-8-0 | 1442.08 | 1530.50 |

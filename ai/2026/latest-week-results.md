@@ -1,18 +1,8 @@
-# Week 13 Results
+# Week 14 Results
 
-## Caleb's Cats vs Advanced Metrics
+## Love Handles vs Caleb's Cats
 
-**Final Score:** Caleb's Cats 86.60 - Advanced Metrics 136.88
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## Love Handles vs America's Team
-
-**Final Score:** Love Handles 131.52 - America's Team 93.86
+**Final Score:** Love Handles 100.44 - Caleb's Cats 120.84
 
 ### Key Performances
 
@@ -20,19 +10,9 @@
 
 ---
 
-## Latin Fury vs Majestic mountain men
+## Advanced Metrics vs Latin Fury
 
-**Final Score:** Latin Fury 77.70 - Majestic mountain men 91.78
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## The Injured Preserve vs Jensen Huang and Sons
-
-**Final Score:** The Injured Preserve 97.52 - Jensen Huang and Sons 131.76
+**Final Score:** Advanced Metrics 164.24 - Latin Fury 120.86
 
 ### Key Performances
 
@@ -40,9 +20,9 @@
 
 ---
 
-## It's MillerTime vs Boeing's Hitmen 
+## America's Team vs The Injured Preserve
 
-**Final Score:** It's MillerTime 114.42 - Boeing's Hitmen  106.70
+**Final Score:** America's Team 148.18 - The Injured Preserve 132.18
 
 ### Key Performances
 
@@ -50,9 +30,29 @@
 
 ---
 
-## Embrace the Darkness vs #1 GangGreen
+## Majestic mountain men vs It's MillerTime
 
-**Final Score:** Embrace the Darkness 81.32 - #1 GangGreen 115.16
+**Final Score:** Majestic mountain men 103.14 - It's MillerTime 138.36
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Jensen Huang and Sons vs Embrace the Darkness
+
+**Final Score:** Jensen Huang and Sons 105.96 - Embrace the Darkness 104.18
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Boeing's Hitmen  vs #1 GangGreen
+
+**Final Score:** Boeing's Hitmen  107.82 - #1 GangGreen 127.48
 
 ### Key Performances
 
