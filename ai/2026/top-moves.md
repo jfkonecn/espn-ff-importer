@@ -4,48 +4,48 @@
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Sione Vaki | RB | DET | 1.1% | 56.0% |
-| 2 | J.K. Dobbins | RB | HOU | 0.1% | 40.6% |
-| 3 | Isiah Pacheco | RB | DET | 0.1% | 26.2% |
-| 4 | Raheim Sanders | RB | CIN | 0.1% | 4.5% |
-| 5 | Dylan Sampson | RB | CIN | 0.1% | 52.6% |
-| 6 | De'Von Achane | RB | MIA | 0.1% | 25.1% |
-| 7 | Harrison Mevis | TE | FA | 0.1% | 14.9% |
-| 8 | Jalen Hurts | RB | PHI | 0.1% | 23.7% |
-| 9 | Mason Rudolph | RB | SEA | 0.1% | 3.6% |
-| 10 | Terry McLaurin | WR | ARI | 0.0% | 26.8% |
-| 11 | Josh Cameron | WR | HOU | 0.0% | 28.9% |
-| 12 | Jaxson Dart | RB | NYG | 0.0% | 18.9% |
-| 13 | LeQuint Allen Jr. | RB | HOU | 0.0% | 0.3% |
-| 14 | Kyle Monangai | RB | CAR | 0.0% | 82.3% |
-| 15 | Jaylen Wright | RB | MIA | 0.0% | 28.1% |
-| 16 | Harrison Wallace III | WR | PIT | 0.0% | 6.2% |
-| 17 | Drake Maye | RB | NE | 0.0% | 62.0% |
-| 18 | Salvon Ahmed | RB | CAR | 0.0% | 0.6% |
-| 19 | Max Hurleman | WR | SEA | 0.0% | 0.5% |
-| 20 | Lew Nichols | RB | SEA | 0.0% | 0.0% |
+| 1 | Anthony Richardson Sr. | RB | IND | 0.2% | 11.9% |
+| 2 | Jason Sanders | TE | NYJ | 0.1% | 42.8% |
+| 3 | Pat Bryant | WR | DEN | 0.1% | 42.8% |
+| 4 | Jets D/ST | D/ST | NYJ | 0.1% | 12.9% |
+| 5 | Ted Hurst III | WR | SF | 0.1% | 3.5% |
+| 6 | 49ers D/ST | D/ST | TB | 0.1% | 68.7% |
+| 7 | Cade Otton | WR | SF | 0.1% | 27.9% |
+| 8 | Chiefs D/ST | D/ST | KC | 0.1% | 57.4% |
+| 9 | Sean Tucker | RB | SF | 0.1% | 2.3% |
+| 10 | Jacory Croskey-Merritt | RB | ARI | 0.0% | 73.6% |
+| 11 | Tommy Tremble | WR | JAX | 0.0% | 2.2% |
+| 12 | Baker Mayfield | RB | SF | 0.0% | 28.7% |
+| 13 | Braelon Allen | RB | NYJ | 0.0% | 59.0% |
+| 14 | Buccaneers D/ST | D/ST | SF | 0.0% | 59.2% |
+| 15 | Cam Ward | RB | TEN | 0.0% | 53.4% |
+| 16 | Bryce Young | RB | JAX | 0.0% | 75.0% |
+| 17 | Packers D/ST | D/ST | GB | 0.0% | 34.7% |
+| 18 | Xavier Hutchinson | WR | HOU | 0.0% | 25.0% |
+| 19 | Harrison Wallace III | WR | PIT | 0.0% | 6.2% |
+| 20 | Khalil Shakir | WR | BUF | 0.0% | 70.9% |
 
 ## Most Dropped Players
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Chris Rodriguez Jr. | RB | HOU | -0.8% | 42.8% |
-| 2 | Bears D/ST | D/ST | CAR | -0.5% | 82.9% |
-| 3 | DeVonta Smith | WR | PHI | -0.4% | 97.7% |
-| 4 | Tyler Bass | TE | BUF | -0.3% | 90.4% |
-| 5 | Tucker Kraft | WR | GB | -0.3% | 85.2% |
-| 6 | Jonah Coleman | RB | DEN | -0.3% | 93.8% |
-| 7 | Blake Corum | RB | LAR | -0.3% | 91.3% |
-| 8 | T.J. Hockenson | WR | MIN | -0.3% | 92.2% |
-| 9 | Jahmyr Gibbs | RB | DET | -0.3% | 99.6% |
-| 10 | C.J. Stroud | RB | HOU | -0.3% | 90.1% |
-| 11 | Zach Charbonnet | RB | LAC | -0.3% | 91.2% |
-| 12 | Rhamondre Stevenson | RB | NE | -0.3% | 91.8% |
-| 13 | Mike Evans | WR | TB | -0.3% | 93.2% |
-| 14 | Parker Washington | WR | HOU | -0.3% | 95.3% |
-| 15 | Bucky Irving | RB | SF | -0.3% | 99.0% |
-| 16 | Caleb Williams | RB | CAR | -0.3% | 92.5% |
-| 17 | Emmett Johnson | RB | KC | -0.3% | 78.3% |
-| 18 | Sam LaPorta | WR | DET | -0.3% | 96.2% |
-| 19 | Cam Little | TE | HOU | -0.3% | 94.6% |
-| 20 | Carnell Tate | WR | TEN | -0.3% | 92.2% |
+| 1 | Sione Vaki | RB | DET | -5.2% | 51.1% |
+| 2 | Tucker Kraft | WR | GB | -4.8% | 80.7% |
+| 3 | Bears D/ST | D/ST | CAR | -1.7% | 81.5% |
+| 4 | Joe Milton III | RB | PHI | -1.6% | 43.2% |
+| 5 | Chris Rodriguez Jr. | RB | HOU | -1.6% | 41.3% |
+| 6 | A.J. Brown | WR | NE | -1.3% | 65.3% |
+| 7 | Raiders D/ST | D/ST | LV | -0.8% | 21.1% |
+| 8 | Isiah Pacheco | RB | DET | -0.8% | 25.4% |
+| 9 | David Montgomery | RB | HOU | -0.8% | 56.7% |
+| 10 | Fernando Mendoza | RB | LV | -0.7% | 46.9% |
+| 11 | Jaylen Wright | RB | MIA | -0.7% | 27.5% |
+| 12 | AJ Barner | WR | LAC | -0.6% | 62.4% |
+| 13 | Panthers D/ST | D/ST | JAX | -0.5% | 25.2% |
+| 14 | DeVonta Smith | WR | PHI | -0.5% | 97.6% |
+| 15 | Audric Estime | RB | NO | -0.5% | 16.9% |
+| 16 | Eagles D/ST | D/ST | PHI | -0.5% | 43.9% |
+| 17 | Devin Singletary | RB | NYG | -0.5% | 23.5% |
+| 18 | Malachi Fields | WR | NYG | -0.5% | 40.4% |
+| 19 | Ameer Abdullah | RB | HOU | -0.4% | 9.4% |
+| 20 | Jake Bates | TE | DET | -0.4% | 80.9% |
