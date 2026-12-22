@@ -2,7 +2,7 @@
 
 **League:** The League
 **Season:** 2026
-**Current Week:** 15
+**Current Week:** 16
 
 | Rank | Team Name | Owner | Points | Record (W-L-T) | Points For | Points Against |
 |------|-----------|-------|--------|----------------|------------|----------------|

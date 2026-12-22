@@ -1,18 +1,8 @@
-# Week 14 Results
+# Week 15 Results
 
-## Love Handles vs Caleb's Cats
+## Boeing's Hitmen  vs Caleb's Cats
 
-**Final Score:** Love Handles 100.44 - Caleb's Cats 120.84
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## Advanced Metrics vs Latin Fury
-
-**Final Score:** Advanced Metrics 164.24 - Latin Fury 120.86
+**Final Score:** Boeing's Hitmen  94.56 - Caleb's Cats 132.76
 
 ### Key Performances
 
@@ -20,19 +10,9 @@
 
 ---
 
-## America's Team vs The Injured Preserve
+## Latin Fury vs America's Team
 
-**Final Score:** America's Team 148.18 - The Injured Preserve 132.18
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## Majestic mountain men vs It's MillerTime
-
-**Final Score:** Majestic mountain men 103.14 - It's MillerTime 138.36
+**Final Score:** Latin Fury 102.88 - America's Team 145.94
 
 ### Key Performances
 
@@ -40,9 +20,9 @@
 
 ---
 
-## Jensen Huang and Sons vs Embrace the Darkness
+## Embrace the Darkness vs Jensen Huang and Sons
 
-**Final Score:** Jensen Huang and Sons 105.96 - Embrace the Darkness 104.18
+**Final Score:** Embrace the Darkness 131.60 - Jensen Huang and Sons 141.88
 
 ### Key Performances
 
@@ -50,9 +30,19 @@
 
 ---
 
-## Boeing's Hitmen  vs #1 GangGreen
+## It's MillerTime vs Advanced Metrics
 
-**Final Score:** Boeing's Hitmen  107.82 - #1 GangGreen 127.48
+**Final Score:** It's MillerTime 84.90 - Advanced Metrics 112.54
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Love Handles vs Majestic mountain men
+
+**Final Score:** Love Handles 111.08 - Majestic mountain men 98.30
 
 ### Key Performances
 

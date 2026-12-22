@@ -226,3 +226,21 @@
 
 ---
 
+## Week 15
+
+**The Injured Preserve** 134.48 *(Bye)*
+
+**Boeing's Hitmen ** 94.56 - **Caleb's Cats** 132.76 *(Winner: Caleb's Cats)*
+
+**Latin Fury** 102.88 - **America's Team** 145.94 *(Winner: America's Team)*
+
+**#1 GangGreen** 106.20 *(Bye)*
+
+**Embrace the Darkness** 131.60 - **Jensen Huang and Sons** 141.88 *(Winner: Jensen Huang and Sons)*
+
+**It's MillerTime** 84.90 - **Advanced Metrics** 112.54 *(Winner: Advanced Metrics)*
+
+**Love Handles** 111.08 - **Majestic mountain men** 98.30 *(Winner: Love Handles)*
+
+---
+
