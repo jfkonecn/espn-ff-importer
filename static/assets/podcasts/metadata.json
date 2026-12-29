@@ -14,6 +14,16 @@
   },
   "episodes": [
     {
+      "file": "2026_PostSeason_Week16.mp3",
+      "title": "Slop Take: Week 16 Playoff Breakdown",
+      "description": "In this high-energy episode of Slop Take, we dive into the intense playoff battles of 'The League,' analyzing standout performances, critical missteps, and the latest NFL developments impacting fantasy outcomes. From dissecting the week's top and bottom teams to ranking the remaining contenders and previewing upcoming matchups, we provide sharp insights and bold takes to keep you ahead in your fantasy league.",
+      "pubDate": "2026-12-29",
+      "duration": "00:21:32",
+      "chapters": "2026_PostSeason_Week16.chapters.json",
+      "explicit": true,
+      "episodeType": "full"
+    },
+    {
       "file": "2026_PostSeason_Week15.mp3",
       "title": "Slop Take: Week 15 Playoff Breakdown",
       "description": "A high-energy, confrontational fantasy football podcast analyzing Week 15 of 'The League' playoffs, featuring in-depth breakdowns, power rankings, and bold predictions.",
