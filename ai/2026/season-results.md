@@ -244,3 +244,19 @@
 
 ---
 
+## Week 16
+
+**Caleb's Cats** 86.40 - **The Injured Preserve** 123.08 *(Winner: The Injured Preserve)*
+
+**America's Team** 73.90 - **#1 GangGreen** 74.00 *(Winner: #1 GangGreen)*
+
+**Latin Fury** 86.02 - **Boeing's Hitmen ** 103.64 *(Winner: Boeing's Hitmen )*
+
+**Jensen Huang and Sons** 116.08 - **Advanced Metrics** 126.44 *(Winner: Advanced Metrics)*
+
+**Embrace the Darkness** 115.48 - **Love Handles** 104.40 *(Winner: Embrace the Darkness)*
+
+**Majestic mountain men** 143.14 - **It's MillerTime** 89.32 *(Winner: Majestic mountain men)*
+
+---
+

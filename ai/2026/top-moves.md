@@ -4,48 +4,48 @@
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Justin Tucker | TE | KC | 0.1% | 12.2% |
-| 2 | Saints D/ST | D/ST | NO | 0.1% | 3.7% |
-| 3 | Elic Ayomanor | WR | TEN | 0.1% | 9.9% |
-| 4 | Matt Gay | TE | LV | 0.1% | 21.8% |
-| 5 | Fernando Mendoza | RB | LV | 0.1% | 36.8% |
-| 6 | Gunnar Helm | WR | TEN | 0.0% | 2.2% |
-| 7 | Harrison Wallace III | WR | PIT | 0.0% | 13.2% |
-| 8 | Xavier Restrepo | WR | TEN | 0.0% | 0.9% |
-| 9 | Lions D/ST | D/ST | DET | 0.0% | 43.9% |
-| 10 | Chargers D/ST | D/ST | BAL | 0.0% | 12.1% |
-| 11 | Andy Borregales | TE | NE | 0.0% | 1.0% |
-| 12 | Emanuel Wilson | RB | LAC | 0.0% | 29.9% |
-| 13 | Tommy DeVito | RB | NE | 0.0% | 2.6% |
-| 14 | Pat Bryant | WR | DEN | 0.0% | 61.0% |
-| 15 | Jordan Addison | WR | MIN | 0.0% | 64.5% |
-| 16 | Braelon Allen | RB | NYJ | 0.0% | 64.1% |
-| 17 | Juwan Johnson | WR | NO | 0.0% | 23.8% |
-| 18 | Justin Herbert | RB | BAL | 0.0% | 33.2% |
-| 19 | Audric Estime | RB | NO | 0.0% | 12.9% |
-| 20 | Reggie Virgil | WR | PIT | 0.0% | 1.0% |
+| 1 | Ben Sauls | TE | NYG | 0.1% | 0.7% |
+| 2 | Audric Estime | RB | NO | 0.1% | 13.6% |
+| 3 | Tyrone Tracy Jr. | RB | NYG | 0.1% | 5.9% |
+| 4 | Malachi Fields | WR | NYG | 0.1% | 29.5% |
+| 5 | Antonio Williams | WR | ARI | 0.1% | 22.3% |
+| 6 | Justice Hill | RB | BAL | 0.0% | 42.9% |
+| 7 | Chiefs D/ST | D/ST | KC | 0.0% | 60.3% |
+| 8 | Caleb Douglas | WR | MIA | 0.0% | 38.2% |
+| 9 | Bills D/ST | D/ST | BUF | 0.0% | 47.2% |
+| 10 | Spencer Rattler | RB | NO | 0.0% | 7.1% |
+| 11 | Pat Bryant | WR | DEN | 0.0% | 70.9% |
+| 12 | Raiders D/ST | D/ST | LV | 0.0% | 7.8% |
+| 13 | Konata Mumpfield | WR | LAR | 0.0% | 23.4% |
+| 14 | Khalil Shakir | WR | BUF | 0.0% | 76.0% |
+| 15 | RJ Harvey | RB | DEN | 0.0% | 73.0% |
+| 16 | Savion Williams | WR | GB | 0.0% | 1.1% |
+| 17 | Xavier Gipson | WR | NYG | 0.0% | 0.4% |
+| 18 | Denzel Boston | WR | CIN | 0.0% | 63.8% |
+| 19 | Tay Martin | WR | DET | 0.0% | 0.1% |
+| 20 | Cedrick Wilson Jr. | WR | DET | 0.0% | 0.0% |
 
 ## Most Dropped Players
 
 | Rank | Player | Position | Team | % Change | % Owned |
 |------|--------|----------|------|----------|----------|
-| 1 | Drew Stevens | TE | ARI | -1.0% | 46.8% |
-| 2 | Drake London | WR | ATL | -0.4% | 98.8% |
-| 3 | Chiefs D/ST | D/ST | KC | -0.4% | 77.8% |
-| 4 | Carnell Tate | WR | TEN | -0.4% | 93.7% |
-| 5 | CeeDee Lamb | WR | DAL | -0.4% | 99.5% |
-| 6 | Raheim Sanders | RB | CIN | -0.4% | 37.1% |
-| 7 | Jonathan Taylor | RB | IND | -0.4% | 99.3% |
-| 8 | Amon-Ra St. Brown | WR | DET | -0.4% | 99.6% |
-| 9 | Zach Charbonnet | RB | LAC | -0.4% | 92.7% |
-| 10 | James Cook III | RB | BUF | -0.3% | 99.6% |
-| 11 | Joe Burrow | RB | CHI | -0.3% | 99.3% |
-| 12 | Packers D/ST | D/ST | GB | -0.3% | 50.7% |
-| 13 | Isaiah Likely | WR | NYG | -0.3% | 97.5% |
-| 14 | Bijan Robinson | RB | ATL | -0.3% | 99.6% |
-| 15 | Matthew Golden | WR | GB | -0.3% | 97.8% |
-| 16 | Seahawks D/ST | D/ST | LAC | -0.3% | 96.4% |
-| 17 | Brock Purdy | RB | TB | -0.3% | 98.8% |
-| 18 | Bucky Irving | RB | SF | -0.3% | 95.5% |
-| 19 | Anthony Richardson Sr. | RB | IND | -0.3% | 54.6% |
-| 20 | Tony Pollard | RB | TEN | -0.2% | 95.6% |
+| 1 | Elic Ayomanor | WR | TEN | -0.7% | 45.7% |
+| 2 | Brian Robinson Jr. | RB | ATL | -0.5% | 41.7% |
+| 3 | Gunnar Helm | WR | TEN | -0.5% | 25.3% |
+| 4 | Bucky Irving | RB | SF | -0.5% | 91.0% |
+| 5 | Kyle Monangai | RB | CAR | -0.5% | 80.5% |
+| 6 | Cam Ward | RB | TEN | -0.5% | 69.7% |
+| 7 | Christian McCaffrey | RB | TB | -0.4% | 99.5% |
+| 8 | Brock Purdy | RB | TB | -0.4% | 98.5% |
+| 9 | Texans D/ST | D/ST | HOU | -0.4% | 83.4% |
+| 10 | Trey McBride | WR | PIT | -0.4% | 99.4% |
+| 11 | Isaac TeSlaa | WR | DET | -0.4% | 5.4% |
+| 12 | Parker Washington | WR | HOU | -0.3% | 96.5% |
+| 13 | George Kittle | WR | TB | -0.3% | 98.8% |
+| 14 | Justin Jefferson | WR | MIN | -0.3% | 99.5% |
+| 15 | Chargers D/ST | D/ST | BAL | -0.3% | 26.8% |
+| 16 | Chuba Hubbard | RB | JAX | -0.3% | 98.9% |
+| 17 | Ja'Marr Chase | WR | CHI | -0.3% | 99.6% |
+| 18 | Buccaneers D/ST | D/ST | SF | -0.3% | 68.6% |
+| 19 | Christian Watson | WR | GB | -0.3% | 97.5% |
+| 20 | CeeDee Lamb | WR | DAL | -0.3% | 99.6% |

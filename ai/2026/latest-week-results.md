@@ -1,18 +1,8 @@
-# Week 15 Results
+# Week 16 Results
 
-## Boeing's Hitmen  vs Caleb's Cats
+## Caleb's Cats vs The Injured Preserve
 
-**Final Score:** Boeing's Hitmen  94.56 - Caleb's Cats 132.76
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## Latin Fury vs America's Team
-
-**Final Score:** Latin Fury 102.88 - America's Team 145.94
+**Final Score:** Caleb's Cats 86.40 - The Injured Preserve 123.08
 
 ### Key Performances
 
@@ -20,19 +10,9 @@
 
 ---
 
-## Embrace the Darkness vs Jensen Huang and Sons
+## America's Team vs #1 GangGreen
 
-**Final Score:** Embrace the Darkness 131.60 - Jensen Huang and Sons 141.88
-
-### Key Performances
-
-*This section would show individual player performances*
-
----
-
-## It's MillerTime vs Advanced Metrics
-
-**Final Score:** It's MillerTime 84.90 - Advanced Metrics 112.54
+**Final Score:** America's Team 73.90 - #1 GangGreen 74.00
 
 ### Key Performances
 
@@ -40,9 +20,39 @@
 
 ---
 
-## Love Handles vs Majestic mountain men
+## Latin Fury vs Boeing's Hitmen 
 
-**Final Score:** Love Handles 111.08 - Majestic mountain men 98.30
+**Final Score:** Latin Fury 86.02 - Boeing's Hitmen  103.64
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Jensen Huang and Sons vs Advanced Metrics
+
+**Final Score:** Jensen Huang and Sons 116.08 - Advanced Metrics 126.44
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Embrace the Darkness vs Love Handles
+
+**Final Score:** Embrace the Darkness 115.48 - Love Handles 104.40
+
+### Key Performances
+
+*This section would show individual player performances*
+
+---
+
+## Majestic mountain men vs It's MillerTime
+
+**Final Score:** Majestic mountain men 143.14 - It's MillerTime 89.32
 
 ### Key Performances
 
